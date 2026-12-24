@@ -11,7 +11,7 @@ A beginner-friendly quiz application built using Python that tests users' Python
 - Input validation
 
 ## Technologies Used
-- Python 3
+- Python 
 - Lists and Dictionaries
 - Loops and Conditional Statements
 - String Formatting
